@@ -1,0 +1,22 @@
+# 编译产物
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 构建输出
+bin/
+out/
+build/
+target/
